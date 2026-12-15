@@ -142,7 +142,7 @@ example (P : EllipticLaw.PairLaw) (D : EllipticLaw.DiagonalLaw)
 #check EllipticLaw.supported_trial_entropyCorrection_bound
 #check EllipticLaw.goodComplement_normalized_entropyCorrection_tendsto
 
--- Section 4: proved finite foundation; main Brown-measure comparison remains open.
+-- Finite estimates for the general-profile comparison. See ArxivCore.lean for Theorem 1.3.
 #check EllipticLaw.Section4.phasePolynomial_monic
 #check EllipticLaw.Section4.phasePolynomial_natDegree
 #check EllipticLaw.Section4.secondMoment_eq_permanent

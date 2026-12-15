@@ -5,11 +5,11 @@ public import EllipticLaw.Appendix.CoarseTrialPermanent
 
 /-! # Supported permanent inequalities and the proved trial estimate
 
-This is a proposition supplied as a hypothesis in the subsequent reduction.
-It is not introduced as an axiom and has no asserted proof. It is the stronger supported
-entropy bound used in Appendix A.2 (Gurvits, arXiv:1106.2844, Theorem 2.2).
-The pressure proof uses the final unconditional trial estimate below, derived
-from the proved coarser capacity inequality; the stronger hypothesis is unnecessary.
+`SupportedPermanentLower` names the supported entropy bound from Appendix A.2
+(Gurvits, arXiv:1106.2844, Theorem 2.2). The first reduction takes it as a
+hypothesis. The pressure proof uses the unconditional estimate below, derived
+from the coarser capacity inequality. The separate Section 4 development proves
+`Section4.supported_bethe_permanent_lower` for general doubly stochastic trials.
 -/
 
 @[expose] public section

@@ -178,8 +178,7 @@
     "The concrete operator construction is preserved. The Abstract extension proves the ordinary-freeness equivalence and representation-independent trace-log and Brown-law transfer.",
     "The weighted periodic-band example is proved using the standard uniform-partition Darboux criterion for Riemann integrability. Its equivalence with almost-everywhere continuity for bounded nonnegative functions is proved in Lean; global continuity and separate measurability are not assumptions. Periodicity is unnecessary for the proved result, so the paper period-one case is covered.",
     "Every finite graph tree has the stated exact power-integral limit; repeated vertex labels are included. The Brown and ESD limits are proved, including a literal canonical product process.",
-    "This completeness claim concerns the requested results and examples in the concrete full-Fock/Wick convention. User-excluded ancillary profile comparisons and every displayed intermediate estimate are not included."
+    "This review covers the listed results and examples in the concrete full-Fock/Wick model. It excludes ancillary profile comparisons and does not assess every intermediate estimate."
   ],
-  "riemann_input_representation": "UniformDarbouxIntegrable: upper minus lower Darboux sums on the closed cells of uniform partitions tend to zero. For bounded nonnegative envelopes, equivalence with almost-everywhere continuity is proved in Lean. Interoperability with mathlib BoxIntegral is not asserted.",
-  "user_scope": "All requested Section 5 conclusions and examples; ancillary profile comparisons excluded at the user request."
+  "riemann_input_representation": "UniformDarbouxIntegrable: upper minus lower Darboux sums on the closed cells of uniform partitions tend to zero. For bounded nonnegative envelopes, equivalence with almost-everywhere continuity is proved in Lean. Interoperability with mathlib BoxIntegral is not asserted."
 }

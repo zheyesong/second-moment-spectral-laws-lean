@@ -80,8 +80,6 @@
   "not_asserted": [
     "Equivalence with a separately defined semicircular-pair definition of a circular element"
   ],
-  "local_only": true,
-  "uses_private_github": false,
   "weak_operator_closure_freeness": "proved for concrete operators with weak-operator-continuous state",
   "explicit_abstract_theorem13": true,
   "positive_state_continuity_derived": true

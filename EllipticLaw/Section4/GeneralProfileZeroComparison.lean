@@ -4,9 +4,9 @@ public import EllipticLaw.Section4.ComposedPressureRescaling
 
 /-! # General-profile zero-measure transfer under the paper's concrete hypotheses
 
-All probabilistic, rescaling and tightness inputs are discharged here. The
-deterministic pressure/potential approximation remains an explicit hypothesis;
-its Brown-measure specialization is still a separate unproved part of Section 4.
+The transfer theorem takes a deterministic pressure approximation as input.
+For the Brown measure, `FockBrownRandomComparison` supplies this input using
+`permanentPressure_fockBrown_tendsto` and proves the comparison results.
 -/
 
 @[expose] public section

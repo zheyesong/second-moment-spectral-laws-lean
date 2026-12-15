@@ -1,0 +1,198 @@
+{
+  "scope": "Guide to the elliptic law and supporting estimates, using the earlier manuscript's Section 3 numbering. These notes describe the arguments. The automated audit checks the Lean declarations separately.",
+  "proof_method_notes": [
+    "The Hermitized input is proved by actual bounded-block resolvent integration, LSI concentration, large-height contraction and holomorphic normal-family continuation",
+    "The pressure lower proof uses the proved coarse permanent capacity inequality; the stronger optional Bethe-entropy interface is unnecessary",
+    "Gaussian concentration is proved through normalized cubes and a central limit theorem",
+    "A direct Fourier argument proves uniform fourth-power integrability and high-power integral decay, the exact concatenated projection power 2/5, the inverse-third-moment estimate (A.4), independent-difference versions, and the original square-root large-cross split"
+  ],
+  "proved_paper_results": [
+    "Proposition A.1: exact second-moment cycle expansion for the actual reciprocal random matrix, in every finite dimension",
+    "Proposition 3.1: constructed Gaussian reference law, exact matching-permanent identity, and off-focal asymptotic second-moment comparison",
+    "Proposition 3.2: pressure and logarithmic moment-ratio limits for bounded log-Sobolev laws, all constructed approximations, and unbounded Gaussian laws",
+    "Lemma 3.3: actual fourth-moment integrability, all-shift exponential upper bounds and the equivalent literal extended-logarithm limsup for bounded log-Sobolev and Gaussian laws, including vanishing moments",
+    "Lemma 3.4 / Appendix A.2: Gaussian pressure lower bound from proved coarse permanent capacity, good-subset counts, matching-root limits, diagonal repair and optimal ellipse sampling",
+    "Proposition 3.5 / Appendix A.4: nonzero-support-polynomial logarithmic integrability, Bernstein concentration, fourth centered moments of order N squared, and the exact nonzero-polynomial pressure comparison",
+    "Proposition 3.6 / Appendix A.4: logarithmic transport with exponent 1/49, one constant chosen before both laws and their coupling over a common density/mixed-moment envelope, and an exact joint direct-site matrix coupling",
+    "Lemma 3.7 / Appendix A.5: bounded same-support approximations preserving real covariance, coupled L2 limits for U, V, UV and the diagonal, uniform density/mixed-moment bounds, and logarithmic Sobolev inequalities",
+    "Lemma A.2 / Appendix A.3: heterogeneous pair laws within one star, common-support coefficient scales, 1/24 shift-uniform and 1/48 full-scale small balls, and two-sided second-moment and variance comparison",
+    "All-positive-height expected Hermitized trace convergence for bounded laws, from finite resolvent identities, concentration, covariance expansion, large-height contraction and holomorphic continuation",
+    "Actual ellipse probability normalization, integral potential, interior and exterior closed formulas, scalar Dyson uniqueness, height derivative, error at most eta and normalization at infinity",
+    "Fixed-positive-height expected regularized-potential convergence for all admissible laws, using proved Frobenius transport and bounded approximation",
+    "Expected absolute potential convergence off the rotated focal segment and at planar almost every point, directly in the original complex-covariance coordinates",
+    "Actual almost-sure weak elliptic law under arbitrary dependence across dimensions, with every analytic input discharged and general complex covariance included",
+    "End of Section 3: almost-sure and mean bounded-Lipschitz convergence under arbitrary coupling and directly for the finite canonical sampling measures",
+    "Empirical probability measures are continuous in matrix entries; bounded-Lipschitz distance separates Borel probability measures and metrizes weak convergence on separable metric spaces",
+    "A concrete countable-product joint realization, explicit uniform variance profiles, complex Gaussian examples, and real Gaussian pair/diagonal examples on proper real supports with tau=kappa=rho",
+    "Direct input laws on real support subspaces, volume-preserving orthonormal coordinate transfer, exact original matrix-law correspondence, and almost-sure/mean weak and expected-potential conclusions for the original subspace sampling model"
+  ],
+  "paper_result_status": {
+    "Repaired trial entropy error": {
+      "status": "proved for the actual good complementary trials",
+      "entry_points": [
+        "EllipticLaw.supported_trial_entropyCorrection_bound",
+        "EllipticLaw.goodComplement_normalized_entropyCorrection_tendsto"
+      ],
+      "proved": "Bethe correction at most N times the largest off-diagonal entry plus total diagonal mass; normalized correction tends to zero on the actual good complementary trial matrices"
+    },
+    "Exact concatenated projection power": {
+      "status": "proved uniformly over laws, block counts, and complex unit coefficients",
+      "entry_points": [
+        "EllipticLaw.concatenated_coordinate_exactPowerSmallBall",
+        "EllipticLaw.concatenated_difference_coordinate_exactPowerSmallBall",
+        "EllipticLaw.heterogeneous_group_projection_exactSmallBall"
+      ],
+      "proved": "Shift-uniform exponent 2/5 for concatenated independent coordinate blocks of dimensions one through four under common density and second-moment bounds"
+    },
+    "Proposition A.1": {
+      "status": "proved",
+      "entry_point": "EllipticLaw.secondMoment_cycle_expansion"
+    },
+    "Proposition 3.1 / (3.2)-(3.3)": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.gaussianReference_secondMoment",
+        "EllipticLaw.gaussianReduction_actual_reference"
+      ]
+    },
+    "Proposition 3.2": {
+      "status": "proved for bounded log-Sobolev laws, constructed approximations, and Gaussian laws",
+      "entry_points": [
+        "EllipticLaw.bounded_law_pressure_and_ratio_proved",
+        "EllipticLaw.gaussian_law_pressure_and_ratio_proved"
+      ],
+      "remaining": "none"
+    },
+    "Lemma 3.3": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.bounded_law_fourthMoment_exponential_upper_proved",
+        "EllipticLaw.gaussian_law_fourthMoment_exponential_upper_proved"
+      ],
+      "proved": "Actual finite LSI fourth-moment estimate, all-positive-height expected Hermitized trace convergence, scalar Dyson potential identification and height integration",
+      "remaining": "none"
+    },
+    "Lemma 3.4 / Appendix A.2": {
+      "status": "proved",
+      "proved": "Proved finite coarse permanent capacity inequality and complete good-subset, repair and optimal sampling argument",
+      "entry_point": "EllipticLaw.gaussianPressureLower_proved",
+      "proof_note": "The pressure argument uses the coarser capacity inequality. Section4.supported_bethe_permanent_lower separately proves the stronger finite inequality."
+    },
+    "Proposition 3.5 uniform law-family constants": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.uniform_envelope_determinant_concentration",
+        "EllipticLaw.uniform_envelope_determinant_pressure_comparison"
+      ],
+      "proved": "Constants selected before the law in the common density/mixed-moment envelope on fixed supports with common tau"
+    },
+    "Proposition 3.5": {
+      "status": "proved",
+      "proved": "Log integrability and almost-sure determinant nonvanishing from a nonzero support value; concentration and (3.10) from explicit full-star small balls",
+      "remaining": "none for concentration and Jensen comparison; full-star estimates are proved"
+    },
+    "Proposition 3.6": {
+      "status": "proved uniformly over a common density and mixed-moment envelope",
+      "proved": "Actual global normalized logarithmic transport, correct matrix coupling marginals, exponent 1/49",
+      "remaining": "none; uniform_both_laws_site_determinant_transport chooses the constant before both laws, coupling, dimension, profile and shift"
+    },
+    "Lemma 3.7 / Appendix A.5": {
+      "status": "proved",
+      "entry_point": "EllipticLaw.boundedApproximation_theorem"
+    },
+    "Appendix A.3 / Lemma A.2": {
+      "status": "proved for heterogeneous pair laws with common density and mixed-moment bounds",
+      "proved": "Actual star representation, common two-sided second moments, full-star small balls, inverse moments and bilinear decoupling",
+      "remaining": "none for Lemma A.2; heterogeneous_star_full_smallBall_uniform, heterogeneous_star_shift_smallBall_uniform and heterogeneous_star_secondMoment_twoSided_uniform"
+    },
+    "End of Section 3 mean bounded-Lipschitz convergence": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.mean_boundedLipschitz_ellipticLaw_proved",
+        "EllipticLaw.canonical_mean_boundedLipschitz_ellipticLaw_proved"
+      ]
+    },
+    "Appendix (A.4) inverse third moment": {
+      "status": "proved uniformly over all block laws and block counts",
+      "entry_points": [
+        "EllipticLaw.concatenated_matrix_inverse_third_bound",
+        "EllipticLaw.concatenated_difference_matrix_inverse_third_bound",
+        "EllipticLaw.heterogeneous_realStar_sqrt_large_cross_probability"
+      ],
+      "proved": "Euclidean image inverse third moment bounded by the Frobenius inverse third power, independent differences, and the original square-root large-cross split"
+    },
+    "Infinite-fourth-moment input example": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.paretoPairLaw_U_fourthMoment_infinite",
+        "EllipticLaw.paretoPairLaw_mixed_secondMoment",
+        "EllipticLaw.pareto_almostSure_circularLaw"
+      ],
+      "proved": "Normalized Pareto pair and diagonal inputs with bounded density, infinite individual fourth moments, mixed second moment one, and almost-sure/mean circular laws"
+    },
+    "Sharp focal-distance deletion": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.matching_distance_deletion_bound",
+        "EllipticLaw.log_secondMoment_distance_comparison_bound",
+        "EllipticLaw.matchingPartition_diagonal_distance_log_cost"
+      ],
+      "proved": "Exact distance-to-focal-segment coefficient in matching/partition deletion, actual finite comparison, and diagonal repair"
+    },
+    "Coarse-to-Bethe entropy error": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.supported_permanent_bethe_error_lower",
+        "EllipticLaw.profile_normalized_entropyCorrection_tendsto"
+      ],
+      "proved": "Exact functional correction bounded by squared-entry sum and N times the largest trial entry; normalized correction vanishes"
+    },
+    "Factorial permanent capacity bound": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.supported_factorial_permanent_lower",
+        "EllipticLaw.doubly_stochastic_permanent_vanDerWaerden",
+        "EllipticLaw.uniform_profile_permanent_factorial"
+      ],
+      "proved": "Exact N!/N^N capacity constant for supported doubly stochastic trials, van der Waerden inequality, and attainment by uniform matrices"
+    },
+    "Periodic band applications": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.arbitraryPeriodicBandProfileSequence",
+        "EllipticLaw.periodicBand_almostSure_ellipticLaw",
+        "EllipticLaw.iteratedLogBand_mean_boundedLipschitz_ellipticLaw"
+      ],
+      "proved": "Symmetric stochastic periodic bands for arbitrary diverging bandwidth, with square-root and fixed iterated-logarithm examples"
+    },
+    "Equivalence of the two input models": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.reciprocalMatrix_coordinate_roundTrip_law",
+        "EllipticLaw.realSubspaceReciprocalMatrix_roundTrip_law"
+      ],
+      "proved": "Bounded-density transfer in both directions, tau/kappa preservation, recovery of original supports, and explicit real Gaussian witnesses"
+    },
+    "Direct real-subspace sampling model": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.almostSureEllipticLaw_realSubspaces",
+        "EllipticLaw.canonical_mean_boundedLipschitz_ellipticLaw_realSubspaces",
+        "EllipticLaw.expected_complexPotential_tendsto_realSubspaces"
+      ]
+    },
+    "Section 3 final assembly": {
+      "status": "proved",
+      "entry_points": [
+        "EllipticLaw.pointwiseExpectedPotential_proved",
+        "EllipticLaw.almostSureEllipticLaw_proved"
+      ],
+      "proved": "All Section 3 input families discharged; actual expected-potential convergence and almost-sure weak elliptic law, including arbitrary dimension couplings and complex rotation",
+      "remaining": "none"
+    },
+    "Lemma 2.13 supporting local-potential-to-measure argument": {
+      "status": "proved for the compact probability measures used here",
+      "proved": "Unconditional positive and negative local L2 controls, uniform integrability, local L1 convergence and full passage from local logarithmic potentials to weak measures"
+    }
+  }
+}

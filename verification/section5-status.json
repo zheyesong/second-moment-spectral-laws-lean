@@ -1,5 +1,5 @@
 {
-  "scope": "Section 5 named results and requested examples, in the concrete full-Fock/Wick model; local-only",
+  "scope": "Named results and examples from the earlier Section 5 in the concrete full-Fock/Wick model. Ancillary profile comparisons are outside this review.",
   "status": "proved in the concrete full-Fock/Wick model",
   "full_section_5_proved": true,
   "section5_modules": 193,
@@ -170,7 +170,5 @@
   ],
   "remaining": [],
   "model_scope": "Actual full-Fock/Wick realization from verified Section 4. The Abstract extension proves the ordinary-freeness equivalence and exact representation-independent trace-log and Brown-law transfer; see abstract-bridge-status.json.",
-  "local_only": true,
-  "riemann_input_representation": "UniformDarbouxIntegrable: upper minus lower Darboux sums on the closed cells of uniform partitions tend to zero. For bounded nonnegative envelopes, equivalence with almost-everywhere continuity is proved in Lean. Interoperability with mathlib BoxIntegral is not asserted.",
-  "user_scope": "All requested Section 5 conclusions and examples; ancillary profile comparisons excluded at the user request."
+  "riemann_input_representation": "UniformDarbouxIntegrable: upper minus lower Darboux sums on the closed cells of uniform partitions tend to zero. For bounded nonnegative envelopes, equivalence with almost-everywhere continuity is proved in Lean. Interoperability with mathlib BoxIntegral is not asserted."
 }
