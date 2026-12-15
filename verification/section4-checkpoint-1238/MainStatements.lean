@@ -1,0 +1,433 @@
+module
+
+import EllipticLaw
+
+#print EllipticLaw.PairLaw
+#print EllipticLaw.DiagonalLaw
+#print EllipticLaw.ProfileSequence
+#print EllipticLaw.Obligations.AlmostSureEllipticLaw
+#check EllipticLaw.secondMoment_cycle_expansion
+#check EllipticLaw.gaussianReduction_actual_reference
+#check EllipticLaw.gaussianPressureLower_proved
+#check EllipticLaw.expectedRegularizedHeightTrace_tendsto_bounded
+#check EllipticLaw.bounded_law_fourthMoment_upper_proved
+#check EllipticLaw.bounded_law_pressure_and_ratio_proved
+#check EllipticLaw.gaussian_law_fourthMoment_exponential_upper_proved
+#check EllipticLaw.gaussian_law_pressure_and_ratio_proved
+#check EllipticLaw.regularizedPotentialUpper_proved
+#check EllipticLaw.admissible_law_determinant_transport
+#check EllipticLaw.determinant_pressure_comparison_of_nonzero
+#check EllipticLaw.uniform_envelope_site_determinant_transport
+#check EllipticLaw.uniform_envelope_expected_logDet_transport
+#check EllipticLaw.StarSupportLaw.ofAmbientMoments
+#check EllipticLaw.uniform_envelope_determinant_transport
+#check EllipticLaw.heterogeneous_star_full_smallBall_uniform
+#check EllipticLaw.heterogeneous_star_secondMoment_twoSided_uniform
+#check EllipticLaw.expected_regularizedPotential_tendsto_proved
+#check EllipticLaw.section3HeightTraceInput_proved
+#check EllipticLaw.pointwiseExpectedPotential_proved
+#check EllipticLaw.almostSureEllipticLaw_proved
+#check EllipticLaw.almostSure_boundedLipschitz_ellipticLaw_proved
+#check EllipticLaw.mean_boundedLipschitz_ellipticLaw_proved
+#check EllipticLaw.canonical_almostSure_ellipticLaw_proved
+#check EllipticLaw.canonical_mean_boundedLipschitz_ellipticLaw_proved
+#check EllipticLaw.uniformProfileSequence
+#check EllipticLaw.gaussian_uniformProfile_almostSure_ellipticLaw
+#check EllipticLaw.gaussian_uniformProfile_mean_boundedLipschitz_ellipticLaw
+#check EllipticLaw.boundedLipschitzDist_eq_zero_iff
+#check EllipticLaw.weak_tendsto_iff_boundedLipschitzDist_tendsto_zero
+#check EllipticLaw.expected_complexPotential_tendsto_proved
+#check EllipticLaw.ae_expected_complexPotential_tendsto_proved
+#check EllipticLaw.expected_complexRegularizedPotential_tendsto_proved
+#check EllipticLaw.realGaussianPairLaw
+#check EllipticLaw.realGaussianPairLaw_kappa
+#check EllipticLaw.realGaussianDiagonalLaw
+#check EllipticLaw.realGaussian_almostSure_ellipticLaw
+#check EllipticLaw.realGaussian_mean_boundedLipschitz_ellipticLaw
+#check EllipticLaw.RealSubspacePairLaw
+#check EllipticLaw.RealSubspaceDiagonalLaw
+#check EllipticLaw.RealSubspacePairLaw.toPairLaw
+#check EllipticLaw.RealSubspaceDiagonalLaw.toDiagonalLaw
+#check EllipticLaw.realSubspaceReciprocalMatrix_law
+#check EllipticLaw.almostSureEllipticLaw_realSubspaces
+#check EllipticLaw.mean_boundedLipschitz_ellipticLaw_realSubspaces
+#check EllipticLaw.canonical_mean_boundedLipschitz_ellipticLaw_realSubspaces
+#check EllipticLaw.expected_complexPotential_tendsto_realSubspaces
+#check EllipticLaw.PairLaw.toRealSubspaceLaw
+#check EllipticLaw.DiagonalLaw.toRealSubspaceLaw
+#check EllipticLaw.reciprocalMatrix_coordinate_roundTrip_law
+#check EllipticLaw.realSubspaceReciprocalMatrix_roundTrip_law
+#check EllipticLaw.RealSubspacePairLaw.toPairLaw_ambientSupport
+#check EllipticLaw.RealSubspaceDiagonalLaw.toDiagonalLaw_ambientSupport
+#check EllipticLaw.realGaussianSubspacePairLaw
+#check EllipticLaw.realGaussianSubspacePairLaw_support_dimension
+#check EllipticLaw.realGaussianSubspaceDiagonalLaw_support_dimension
+#check EllipticLaw.realGaussianSubspace_mean_boundedLipschitz_ellipticLaw
+#print EllipticLaw.RealSubspacePairLaw
+#print EllipticLaw.RealSubspaceDiagonalLaw
+#check EllipticLaw.uniform_both_laws_determinant_transport
+#check EllipticLaw.uniform_both_laws_site_determinant_transport
+#check EllipticLaw.uniform_both_laws_expected_logDet_transport
+#check EllipticLaw.uniform_envelope_determinant_concentration
+#check EllipticLaw.uniform_envelope_determinant_pressure_comparison
+#check EllipticLaw.circulantProfile_stochastic
+#check EllipticLaw.periodicBandSupport_card_lower
+#check EllipticLaw.periodicBandSupport_card_upper
+#check EllipticLaw.arbitraryPeriodicBandProfileSequence
+#check EllipticLaw.sqrtBandProfileSequence
+#check EllipticLaw.iteratedLogBandProfileSequence
+#check EllipticLaw.periodicBand_almostSure_ellipticLaw
+#check EllipticLaw.periodicBand_mean_boundedLipschitz_ellipticLaw
+#check EllipticLaw.iteratedLogBand_almostSure_ellipticLaw
+#check EllipticLaw.iteratedLogBand_mean_boundedLipschitz_ellipticLaw
+#check EllipticLaw.sqrtBand_mean_boundedLipschitz_ellipticLaw
+#check EllipticLaw.sum_cycle_activity_le_trace_div_length
+#check EllipticLaw.sum_cycle_activity_le_profile_div_length
+#print axioms EllipticLaw.almostSureEllipticLaw_proved
+
+example (P : EllipticLaw.PairLaw) (D : EllipticLaw.DiagonalLaw)
+    (S : EllipticLaw.ProfileSequence) : EllipticLaw.Obligations.AlmostSureEllipticLaw P D S :=
+  EllipticLaw.almostSureEllipticLaw_proved P D S
+#check EllipticLaw.coordinate_global_characteristic_gap
+#check EllipticLaw.euclidean_projection_global_characteristic_gap
+#check EllipticLaw.independent_coordinate_improvedPowerSmallBall
+#check EllipticLaw.concatenated_matrix_negativeThirdMoment
+#check EllipticLaw.concatenated_difference_matrix_negativeThirdMoment
+#check EllipticLaw.concatenated_matrix_inverse_third_bound
+#check EllipticLaw.concatenated_difference_matrix_inverse_third_bound
+#check EllipticLaw.quadratic_large_cross_sqrt_probability
+#check EllipticLaw.heterogeneous_realStar_sqrt_large_cross_probability
+#check EllipticLaw.coordinateMatrixImage_ae_ne_zero
+#check EllipticLaw.concatenated_matrix_inverse_third_extended_bound
+#check EllipticLaw.concatenated_difference_matrix_inverse_third_extended_bound
+#check EllipticLaw.RealScalarLaw.toPairLaw
+#check EllipticLaw.RealScalarLaw.toDiagonalLaw
+#check EllipticLaw.standardizedParetoScalarLaw
+#check EllipticLaw.paretoPairLaw_U_fourthMoment_infinite
+#check EllipticLaw.paretoPairLaw_mixed_secondMoment
+#check EllipticLaw.pareto_almostSure_circularLaw
+#check EllipticLaw.pareto_mean_boundedLipschitz_circularLaw
+#check EllipticLaw.matching_distance_deletion_bound
+#check EllipticLaw.matching_distance_ratio_bound
+#check EllipticLaw.matching_distance_set_deletion_square_bound
+#check EllipticLaw.weightedCyclePartition_distance_deletion_ratio
+#check EllipticLaw.cycle_inclusion_distance_ratio_bound
+#check EllipticLaw.log_secondMoment_distance_comparison_bound
+#check EllipticLaw.matchingPartition_diagonal_distance_log_cost
+#check EllipticLaw.permanentEntropyFunctional_eq_coarse_add_correction
+#check EllipticLaw.supported_permanent_bethe_error_lower
+#check EllipticLaw.profile_normalized_entropyCorrection_tendsto
+#check EllipticLaw.polynomial_negative_roots_finite_capacity
+#check EllipticLaw.stable_factorial_capacity_coefficient_lower
+#check EllipticLaw.factorial_capacity_constant_ge_exp_neg
+#check EllipticLaw.supported_factorial_permanent_lower
+#check EllipticLaw.doubly_stochastic_permanent_vanDerWaerden
+#check EllipticLaw.uniform_profile_permanent_factorial
+
+-- Exact Appendix A.3 projection power, uniformly over concatenated blocks.
+#check EllipticLaw.concatenated_coordinate_exactPowerSmallBall
+#check EllipticLaw.concatenated_difference_coordinate_exactPowerSmallBall
+#check EllipticLaw.heterogeneous_group_projection_exactSmallBall
+#check EllipticLaw.coordinate_projection_fourth_fourier_bound
+#check EllipticLaw.euclidean_projection_high_power_bound
+
+-- Literal extended-log limsup of Lemma 3.3, including zero moments.
+#check EllipticLaw.bounded_law_fourthMoment_extended_limsup_proved
+#check EllipticLaw.gaussian_law_fourthMoment_extended_limsup_proved
+#check EllipticLaw.exponential_upper_iff_extended_log_limsup_le
+
+-- Appendix A.2 entropy error with possibly large repaired diagonal entries.
+#check EllipticLaw.permanentEntropyCorrection_le_offDiagonal_and_trace
+#check EllipticLaw.supported_permanent_bethe_trace_error_lower
+#check EllipticLaw.supported_trial_entropyCorrection_bound
+#check EllipticLaw.goodComplement_normalized_entropyCorrection_tendsto
+
+-- Section 4: proved finite foundation; main Brown-measure comparison remains open.
+#check EllipticLaw.Section4.phasePolynomial_monic
+#check EllipticLaw.Section4.phasePolynomial_natDegree
+#check EllipticLaw.Section4.secondMoment_eq_permanent
+#check EllipticLaw.Section4.secondMoment_principal_expansion
+#check EllipticLaw.Section4.rescalingCost_add
+#check EllipticLaw.Section4.permanentPressure_rescaling_bounds
+#check EllipticLaw.Section4.phase_momentRatio_rescaling_invariant
+#check EllipticLaw.Section4.boundedNormalize_row_sum_le_one
+#check EllipticLaw.Section4.boundedNormalize_column_sum_le_one
+#check EllipticLaw.Section4.bounded_normalization_cost_bound
+#check EllipticLaw.Section4.bounded_average_variance_implies_row_tails
+#check EllipticLaw.Section4.row_tails_imply_bounded_log_row_average
+#check EllipticLaw.Section4.log_activity_permanent_removeDiagonal_uniform_bound
+#check EllipticLaw.Section4.normalized_log_permanent_diagonal_reduction_tendsto
+#check EllipticLaw.Section4.log_permanent_eq_mean_logWeight_add_entropy
+#check EllipticLaw.Section4.log_permanent_eq_edge_energy_add_entropy
+#check EllipticLaw.Section4.activeEdgeMarginal_balanced
+#check EllipticLaw.Section4.hasDiniSmallBall_of_power
+#check EllipticLaw.Section4.diniEnvelope_tendsto_zero
+#check EllipticLaw.Section4.zeroMeasure_probability
+#check EllipticLaw.Section4.ae_normalizedLogPolynomial_eq_zeroMeasure_potential
+#check EllipticLaw.Section4.permanent_le_product_row_sums
+#check EllipticLaw.Section4.log_activity_permanent_ratio_bounds
+#check EllipticLaw.Section4.log_activity_permanent_raise_floor
+#print EllipticLaw.Section4.EntryLaw
+#print EllipticLaw.Section4.GeneralProfileSequence
+#print axioms EllipticLaw.Section4.secondMoment_eq_permanent
+#print axioms EllipticLaw.Section4.log_permanent_eq_edge_energy_add_entropy
+#check EllipticLaw.Section4.FiniteLaw.entropy_chain_rule
+#check EllipticLaw.Section4.FiniteLaw.entropy_pair_chain_rule
+#check EllipticLaw.Section4.FiniteLaw.entropy_vector_le
+#check EllipticLaw.Section4.FiniteLaw.conditionalVariableEntropy_chain
+#check EllipticLaw.Section4.FiniteLaw.relativeEntropy_nonneg
+#check EllipticLaw.Section4.binary_entropy_jensen_gap
+#check EllipticLaw.Section4.FiniteLaw.binary_information_covariance_bound
+#check EllipticLaw.Section4.randomReveal_likelihood
+#check EllipticLaw.Section4.randomRevealJoint_original_marginal
+#check EllipticLaw.Section4.randomRevealJoint_actual_posterior
+#check EllipticLaw.Section4.randomRevealJoint_information_cost
+#check EllipticLaw.Section4.permutation_reveal_conditional_covariance_bound
+#print axioms EllipticLaw.Section4.permutation_reveal_conditional_covariance_bound
+#check EllipticLaw.Section4.activity_gibbs_reveal_row_entropy_bound
+#check EllipticLaw.Section4.activity_gibbs_conditional_diffuse_bound
+#check EllipticLaw.Section4.uniform_revealed_edge_diffuseness
+#check EllipticLaw.Section4.revealed_edge_energy_normalized_tendsto
+#check EllipticLaw.Section4.integral_log_interpolation_formula
+#check EllipticLaw.Section4.integral_log_interpolation_upper
+#check EllipticLaw.Section4.integral_log_interpolation_regularized_upper
+#print axioms EllipticLaw.Section4.uniform_revealed_edge_diffuseness
+
+#check EllipticLaw.Section4.permutation_entropy_active_edge_bound
+#check EllipticLaw.Section4.mean_active_entropy_bound
+#check EllipticLaw.Section4.uniform_revealed_entropy_excess
+#check EllipticLaw.Section4.revealed_entropy_excess_normalized_tendsto
+#check EllipticLaw.Section4.uniform_gibbs_entropy_active_upper
+
+#check EllipticLaw.Section4.exists_positiveDysonSolution
+#check EllipticLaw.Section4.canonicalPositiveDysonSolution
+#check EllipticLaw.Section4.PositiveDysonSolution.unique
+#check EllipticLaw.Section4.PositiveDysonSolution.variational_upper_corrected
+#check EllipticLaw.Section4.uniform_log_permanent_finiteDyson_upper
+#check EllipticLaw.Section4.finiteDysonPotential_height_normalization
+
+#check EllipticLaw.Section4.dysonParameter_potential_continuous
+#check EllipticLaw.Section4.canonicalDysonLogs_contDiffAt_path
+#check EllipticLaw.Section4.finiteDysonPotential_hasDerivAt_path
+#check EllipticLaw.Section4.finiteDysonPotential_activity_ratio_bounds
+#check EllipticLaw.Section4.finiteDysonPotential_rescaling_bounds
+#check EllipticLaw.Section4.finiteDysonPotential_profile_mono
+#check EllipticLaw.Section4.finiteDysonPotential_tendsto_zeroHeight
+#check EllipticLaw.Section4.zeroHeightDysonPotential_variational_upper
+#check EllipticLaw.Section4.uniform_log_permanent_zeroHeight_upper
+#check EllipticLaw.Section4.zeroHeight_permanent_positive_excess_tendsto
+
+#check EllipticLaw.Section4.activityFloorKernel_integrable_bound
+#check EllipticLaw.Section4.dysonProfilePotential_aemeasurable
+#check EllipticLaw.Section4.dysonProfilePotential_integrableOn_ball
+#check EllipticLaw.Section4.permanentPressure_integrableOn_ball
+#check EllipticLaw.Section4.uniform_localPositiveDysonError_floor_bound
+#check EllipticLaw.Section4.uniformLocalPositiveDysonError_tendsto
+
+#check EllipticLaw.Section4.rowLinear_concentration_bound
+#check EllipticLaw.Section4.exists_dini_nonconcentration_scale
+#check EllipticLaw.Section4.rowLinear_diniEnvelope_bound
+#check EllipticLaw.Section4.EntryLaw.normalized_linear_forms_dini
+#check EllipticLaw.Section4.uniform_rowLinear_diniEnvelope_small
+
+#check EllipticLaw.Section4.dini_noAtoms
+#check EllipticLaw.Section4.dini_clipping_error_integrable_bound
+#check EllipticLaw.Section4.dini_log_transport_cutoff_bound
+#check EllipticLaw.Section4.coupledRowDifference_secondMoment
+#check EllipticLaw.Section4.coupled_affine_row_log_transport
+#check EllipticLaw.Section4.randomPolynomialValue_isAffineInRows
+#check EllipticLaw.Section4.row_affine_normalized_log_transport
+#check EllipticLaw.Section4.randomPolynomialValue_log_replacement
+
+#check EllipticLaw.Section4.complexConvolution_density_bound
+#check EllipticLaw.Section4.normalizedComplexLaw_variance
+#check EllipticLaw.Section4.smoothedEntryLaw_variance_pos
+#check EllipticLaw.Section4.normalizedSmoothedEntryLaw_boundedDensity
+#check EllipticLaw.Section4.normalizedSmoothedEntryCoupling
+#check EllipticLaw.Section4.normalizedSmoothedEntryCoupling_meanSquare_tendsto_zero
+#check EllipticLaw.Section4.normalizedSmoothedEntryLaw_eventually_concentration
+#check EllipticLaw.Section4.coupledRowsLeft_measurePreserving
+#check EllipticLaw.Section4.coupledRowsRight_measurePreserving
+
+#check EllipticLaw.Section4.thirdMultiplier_thirdMoment
+#check EllipticLaw.Section4.thirdMultiplier_meanSquare_tendsto_zero
+#check EllipticLaw.Section4.boundedEntryApproximation_mixedThird
+#check EllipticLaw.Section4.exists_bounded_entry_approximation
+#check EllipticLaw.Section4.boundedEntryApproximation_dini
+#check EllipticLaw.Section4.EntryLaw.exists_approximation_nonconcentration_scale
+#check EllipticLaw.Section4.EntryLaw.approximation_diniEnvelope_bound
+#check EllipticLaw.Section4.EntryLaw.uniform_randomPolynomial_log_approximation
+
+-- Row-affine concentration, integrability and the finite pressure comparison.
+#check EllipticLaw.Section4.row_affine_log_integrable
+#check EllipticLaw.Section4.row_linear_powerSmallBall
+#check EllipticLaw.Section4.row_affine_fullScale_powerSmallBall
+#check EllipticLaw.Section4.row_affine_log_resampling_power
+#check EllipticLaw.Section4.row_affine_log_concentration
+#check EllipticLaw.Section4.randomPolynomialValue_log_concentration
+#check EllipticLaw.Section4.normalizedPhaseLog_fourth_moment
+#check EllipticLaw.Section4.normalizedPhaseLog_local_fourth_moment
+#check EllipticLaw.Section4.ae_local_normalizedPhaseLog_concentration
+#check EllipticLaw.Section4.ae_integer_disk_normalizedPhaseLog_concentration
+#check EllipticLaw.Section4.ae_randomPolynomialValue_ne_zero
+#check EllipticLaw.Section4.row_affine_log_moment_comparison
+#check EllipticLaw.Section4.phase_log_pressure_comparison
+
+-- Actual weighted-cycle bounds and normalized reference profiles.
+#check EllipticLaw.Section4.gibbs_specified_rows_probability_bound
+#check EllipticLaw.Section4.pairComponents_pairwise_disjoint
+#check EllipticLaw.Section4.sum_alternating_component_weights
+#check EllipticLaw.Section4.marked_pair_components_probability_bound
+#check EllipticLaw.Section4.short_alternating_cycle_activity_bound
+#check EllipticLaw.Section4.fullPairMultiplier_eq_cycle_shared_product
+#check EllipticLaw.Section4.weighted_pair_cycle_normalized_bound
+#check EllipticLaw.Section4.weighted_pair_cycle_uniform_small
+#check EllipticLaw.Section4.referenceSecondProfile_row_sum
+#check EllipticLaw.Section4.referenceSecondProfile_column_sum
+#check EllipticLaw.Section4.referenceSecondProfile_log_permanent_lower
+#check EllipticLaw.Section4.diagonalReferenceRatio_excess_bound
+#check EllipticLaw.Section4.reference_shared_edge_sum_bound
+#check EllipticLaw.Section4.reference_cycle_normalized_bound
+#check EllipticLaw.Section4.centerLogPenalty_integrable_bound
+
+-- Direct actual fourth moments and the finite relative-moment estimate.
+#check EllipticLaw.Section4.even_quadruple_row_pairings
+#check EllipticLaw.Section4.rawQuadrupleComplement_fiber_card
+#check EllipticLaw.Section4.quadrupleComplementPermutation
+#check EllipticLaw.Section4.cycleChoice_factors_subset
+#check EllipticLaw.Section4.quadrupleCycleCode_injective
+#check EllipticLaw.Section4.even_quadruple_weight_sum_bound
+#check EllipticLaw.Section4.bounded_affine_fourth_moment_bound
+#check EllipticLaw.Section4.RowFourthControls.even_row_integral_bound
+#check EllipticLaw.Section4.sum_fourPermutationValue_integral_norm_bound
+#check EllipticLaw.Section4.finite_sum_fourth_integrable_bound
+#check EllipticLaw.Section4.affineEntryFamily_fourth_controls
+#check EllipticLaw.Section4.independentPhaseValue_fourth_bound
+#check EllipticLaw.Section4.affinePhase_fourth_bound
+#check EllipticLaw.Section4.randomPolynomialValue_eq_affinePhase
+#check EllipticLaw.Section4.affinePhase_secondMoment
+#check EllipticLaw.Section4.affinePhase_second_square_le_fourth
+#check EllipticLaw.Section4.pairCycleExpectation_row_scaling
+#check EllipticLaw.Section4.affinePhase_momentRatio_cycle_bound
+#check EllipticLaw.Section4.affinePhase_relative_fourth_bound
+#check EllipticLaw.Section4.averageCenterLogPenalty_integrable_bound
+#check EllipticLaw.Section4.log_rescaled_inverse_activity
+#check EllipticLaw.Section4.rescaledCenterLogPenalty_pointwise_bound
+
+-- Full expected Proposition 4.3 under the actual Dini law and bounded-cost rescaling.
+#check EllipticLaw.Section4.phaseRelativeFourthMoment_measurable
+#check EllipticLaw.Section4.affinePhase_momentRatio_rescaling
+#check EllipticLaw.Section4.integrated_relative_fourth_bound
+#check EllipticLaw.Section4.uniform_integrated_relative_fourth_small
+#check EllipticLaw.Section4.integrable_sqrt_bound
+#check EllipticLaw.Section4.finite_local_log_pressure_error_bound
+#check EllipticLaw.Section4.bounded_uniform_local_pressure_small
+#check EllipticLaw.Section4.approximation_uniform_local_pressure_small
+#check EllipticLaw.Section4.coupled_log_pressure_triangle
+#check EllipticLaw.Section4.local_log_pressure_error_transport
+#check EllipticLaw.Section4.dini_uniform_local_pressure_small
+#check EllipticLaw.Section4.uniformLocalLogPressureError_tendsto
+
+#check EllipticLaw.Section4.meanPhasePressureError_integrable_bound
+
+#check EllipticLaw.Section4.matrix_pressure_error_marginal
+
+#check EllipticLaw.Section4.local_pressure_triangle
+
+#check EllipticLaw.Section4.ae_local_pressure_of_expected_and_concentration
+
+#check EllipticLaw.Section4.PressureRescaling.ofBoundedSums
+
+#check EllipticLaw.Section4.PressureRescaling.ofBoundedLogRows
+
+#check EllipticLaw.Section4.PressureRescaling.ofLogRowTails
+
+#check EllipticLaw.Section4.proposition43_expected
+
+#check EllipticLaw.Section4.proposition43_almostSure
+
+#check EllipticLaw.Section4.proposition43_almostSure_integer_disks
+
+#check EllipticLaw.Section4.phasePolynomial_coeff_continuous
+
+#check EllipticLaw.Section4.phasePolynomial_root_norm_bound
+
+#check EllipticLaw.Section4.normalizedPhaseLog_local_square_bound
+
+#check EllipticLaw.Section4.normalizedPhaseLog_local_L1_tendsto_of_data_tendsto
+
+#check EllipticLaw.Section4.zeroMeasure_bounded_test_tendsto_of_data_tendsto
+
+#check EllipticLaw.Section4.zeroProbabilityMeasure_continuous
+
+#check EllipticLaw.Section4.zeroMeasure_measurable
+
+#check EllipticLaw.Section4.zeroProbabilityMeasure_measurable
+
+#check EllipticLaw.Section4.random_zeroMeasure_measurable
+
+#check EllipticLaw.Section4.random_zeroProbabilityMeasure_measurable
+
+#check EllipticLaw.Section4.continuous_boundedLipschitzDist_zeroMeasure
+
+#check EllipticLaw.Section4.random_boundedLipschitzDist_zeroMeasure_integrable
+
+#check EllipticLaw.Section4.compact_measure_log_integrable_ae
+
+#check EllipticLaw.Section4.compact_measure_smoothed_difference
+
+#check EllipticLaw.Section4.compact_lipschitz_test_potential_bound
+
+#check EllipticLaw.Section4.boundedLipschitzDist_potential_bound
+
+#check EllipticLaw.Section4.boundedLipschitzDist_tendsto_zero_of_local_potential_distance
+
+#check EllipticLaw.Section4.mean_boundedLipschitzDist_tendsto_zero_of_local_potential_distance
+
+#check EllipticLaw.Section4.uniformCutoffTight_of_weak_tendsto
+
+#check EllipticLaw.Section4.localPotentialDistance_random_zeroMeasure_measurable
+
+#check EllipticLaw.Section4.mean_localPotentialDistance_zeroMeasure_bound
+
+#check EllipticLaw.Section4.mean_zeroMeasure_comparison_of_pressure
+
+#check EllipticLaw.Section4.ae_zeroMeasure_comparison_of_pressure
+
+#check EllipticLaw.Section4.radialPressureKernel_hasRightDeriv
+
+#check EllipticLaw.Section4.radialLogPressure_hasRightDeriv
+
+#check EllipticLaw.Section4.squared_radius_distribution_eq_rightDeriv
+
+#check EllipticLaw.Section4.squaredRadiusDistribution_tendsto_zero_right
+
+#check EllipticLaw.Section4.radial_rightDeriv_tendsto_atom_zero
+
+#check EllipticLaw.Section4.circle_log_kernel_abs_integral_bound
+
+#check EllipticLaw.Section4.circle_average_measure_potential
+
+#check EllipticLaw.Section4.RotationInvariant.radialPotentialPressure_eq
+
+#check EllipticLaw.Section4.rotationInvariant_squared_radius_deriv
+
+#check EllipticLaw.Section4.rotationInvariant_radial_deriv_atom_zero
+
+#check EllipticLaw.Section4.compact_measure_eq_of_ae_potential_eq
+
+#check EllipticLaw.Section4.rotationInvariant_of_ae_radial_potential
+
+#check EllipticLaw.Section4.rotationInvariant_measure_eq_of_radialPressure_eq
+
+#check EllipticLaw.Section4.exponentialGibbsLaw_energy
+
+#check EllipticLaw.Section4.exponentialLogPartition_convex
+
+#check EllipticLaw.Section4.scalarPermanentPressure_eq_twice_pressure
+
+#check EllipticLaw.Section4.scalarPermanentPressure_increment_bounds
+
+#check EllipticLaw.Section4.scalarPermanentPressure_lipschitz
+
+#check EllipticLaw.Section4.scalarPermanentPressure_convex

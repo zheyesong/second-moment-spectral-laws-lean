@@ -1,0 +1,34 @@
+module
+
+import EllipticLaw
+
+/-! Principal statements for the abstract circular-family bridge. -/
+
+#check EllipticLaw.Abstract.FreelyIndependentSubalgebras
+#check EllipticLaw.Abstract.generatorPolynomialAlgebra_eq_adjoin
+#check EllipticLaw.Abstract.fockColorLocalAlgebras_free
+#check EllipticLaw.Abstract.free_sameMarginalStarMoments_sameJointStarMoments
+#check EllipticLaw.Abstract.freelyIndependent_circularMarginals_jointLaw
+#check EllipticLaw.Abstract.circularJointLaw_iff_free_circularMarginals
+#check EllipticLaw.Abstract.cfc_expectation_eq_of_moments
+#check EllipticLaw.Abstract.regularized_log_expectation_eq
+#check EllipticLaw.Abstract.circularProfile_sameStarMoments
+#check EllipticLaw.Abstract.freeCircularProfile_regularizedLogPotential_eq
+#check EllipticLaw.Abstract.freeCircularProfile_existsUnique_brownLaw
+#check EllipticLaw.Abstract.freeCircularProfile_brownLaw_eq_fock
+#check EllipticLaw.Abstract.freeCircularProfile_zeroHeight_limit
+#check EllipticLaw.Abstract.circularMarginals_iff_standardStarLaws
+#check EllipticLaw.Abstract.circularJointLaw_iff_free_standardStarLaws
+#check EllipticLaw.Abstract.circularJointLaw_iff_wot_free_circularMarginals
+#check EllipticLaw.Abstract.fockCircular_wot_generatorAlgebras_free
+#check EllipticLaw.Abstract.freeFamilyBrownMeasure_independent_of_realization
+#check EllipticLaw.Abstract.abstract_theorem13_bounded_test_mean
+#check EllipticLaw.Abstract.abstract_theorem13_bounded_test_inProbability
+#check EllipticLaw.Abstract.abstract_theorem13_bounded_test_almostSure
+#check EllipticLaw.Abstract.positiveLinearFunctional_continuous
+#check EllipticLaw.Abstract.positiveFreeCircularFamily
+#check EllipticLaw.Abstract.positiveFreeCircularFamily_state
+
+#print axioms EllipticLaw.Abstract.circularJointLaw_iff_free_circularMarginals
+#print axioms EllipticLaw.Abstract.freeCircularProfile_brownLaw_eq_fock
+#print axioms EllipticLaw.Abstract.freeCircularProfile_existsUnique_brownLaw

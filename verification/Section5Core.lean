@@ -1,0 +1,177 @@
+module
+
+import EllipticLaw
+
+/-! Section 5 completed and partial entry points; see section5-status.json. -/
+
+#check EllipticLaw.Section5.proposition55_mean_comparison
+#check EllipticLaw.Section5.proposition55_almostSure_comparison
+#check EllipticLaw.Section5.proposition55_common_limit_inProbability
+#check EllipticLaw.Section5.proposition55_common_limit_almostSure
+#check EllipticLaw.Section5.rescaled_proposition55_mean_comparison
+#check EllipticLaw.Section5.rescaled_proposition55_common_limit_almostSure
+#check EllipticLaw.Section5.theorem16_mean_boundedLipschitz
+#check EllipticLaw.Section5.theorem16_inProbability
+#check EllipticLaw.Section5.theorem16_almostSure
+#check EllipticLaw.Section5.stochastic_fockBrownMeasure_eq_circular
+#check EllipticLaw.Section5.lemma54_finite_dyson_variational_formula
+#check EllipticLaw.Section5.lemma54_infimum_attained
+#check EllipticLaw.Section5.lemma54_regularized_brown_variational_formula
+#check EllipticLaw.Section5.radialVariationalActivity_expanded
+#check EllipticLaw.Section5.theorem53_ESD_subsequential_necessity
+#check EllipticLaw.Section5.theorem53_brown_subsequential_necessity
+#check EllipticLaw.Section5.fockBrown_finite_radial_necessity
+#check EllipticLaw.Section5.diskAnnulus_area_density
+#check EllipticLaw.Section5.diskAnnulus_radial_distribution_gap
+#check EllipticLaw.Section5.diskAnnulus_no_atom_zero
+#check EllipticLaw.Section5.diskAnnulus_radial_admissibility
+#check EllipticLaw.Section5.weightedCycleProfile_variance_bounds
+#check EllipticLaw.Section5.diskAnnulusCycleWeights_eq_quantile
+#check EllipticLaw.Section5.treeWeight
+#check EllipticLaw.Section5.markedTreeWeight
+#check EllipticLaw.Section5.unmarked_limits_give_zeroField_marked_limits
+#check EllipticLaw.Section5.symmetric_regularization_error_bound
+
+#check EllipticLaw.Section5.radialQuantile_le_iff
+#check EllipticLaw.Section5.radialQuantile_cdf_eq_parameter_of_positive
+#check EllipticLaw.Section5.admissible_radial_quantile_properties
+
+#check EllipticLaw.Section5.quantileRadiusLaw_eq_squaredRadiusLaw
+#check EllipticLaw.Section5.uniform_quantile_radial_pressure
+#check EllipticLaw.Section5.realizingCycleProfile_bounds
+#check EllipticLaw.Section5.annularGap_general_quantile_eq
+#check EllipticLaw.Section5.annularGap_general_cycle_weights_eq
+#check EllipticLaw.Section5.cycle_pressure_average_clipping_error
+
+#check EllipticLaw.Section5.falling_endpoint_midpoint_product_bounds
+#check EllipticLaw.Section5.falling_endpoint_midpoint_log_bounds
+#check EllipticLaw.Section5.monotone_partition_quadrature_error
+#check EllipticLaw.Section5.monotone_midpoint_quadrature_error
+
+#check EllipticLaw.Section5.layer_permutation_card
+#check EllipticLaw.Section5.permanent_layerBlockMatrix
+#check EllipticLaw.Section5.weightedCycleProfile_principal_permanent
+#check EllipticLaw.Section5.weightedCycleProfile_principal_permanent_zero
+#check EllipticLaw.Section5.weighted_layer_subset_enumeration
+#check EllipticLaw.Section5.weighted_cycle_permanent_expansion
+#check EllipticLaw.Section5.elementarySubsetSum_bounds
+#check EllipticLaw.Section5.elementarySubsetSum_eq_zero_of_prefix_zero
+#check EllipticLaw.Section5.normalized_factorial_log_bounds
+#check EllipticLaw.Section5.midpoint_cycle_permanent_product_bounds
+#check EllipticLaw.Section5.midpoint_cycle_permanent_pressure_error
+#check EllipticLaw.Section5.quantile_midpoint_integral_error
+#check EllipticLaw.Section5.realizing_cycle_pressure_error
+#check EllipticLaw.Section5.realizing_cycle_pressure_tendsto
+#check EllipticLaw.Section5.diskAnnulus_realizing_profile_eq
+#check EllipticLaw.Section5.diskAnnulus_cycle_pressure_tendsto
+
+#check EllipticLaw.Section5.permanent_isolated_complement
+#check EllipticLaw.Section5.permanent_zeroPadded_activity
+#check EllipticLaw.Section5.cycle_dimension_identity
+#check EllipticLaw.Section5.cyclePadding_ratio_tendsto
+#check EllipticLaw.Section5.realizingProfileSequence_vanishing
+#check EllipticLaw.Section5.realizingProfileSequence_row_tails
+#check EllipticLaw.Section5.realizingProfile_pressure_tendsto
+#check EllipticLaw.Section5.theorem53_realizable_iff
+#check EllipticLaw.Section5.theorem53_profile_realization
+#check EllipticLaw.Section5.theorem53_brown_realization
+#check EllipticLaw.Section5.theorem53_ESD_realization
+#check EllipticLaw.Section5.theorem53_ESD_realization_almostSure
+#check EllipticLaw.Section5.theorem53_canonical_ESD_realization
+#check EllipticLaw.Section5.diskAnnulus_padded_profile_eq
+#check EllipticLaw.Section5.diskAnnulus_ESD_convergence
+#check EllipticLaw.Section5.diskAnnulus_ESD_almostSure
+#check EllipticLaw.Section5.diskAnnulus_canonical_ESD_convergence
+
+#check EllipticLaw.Section5.treeMessageStep_average_difference
+#check EllipticLaw.Section5.markedPlaneWeight_stability
+#check EllipticLaw.Section5.markedPlaneWeight_symmetric_sandwich_error
+#check EllipticLaw.Section5.markedPlaneWeight_limit_transfer
+#check EllipticLaw.Section5.symmetric_regularization_closedDisk_error
+#check EllipticLaw.Section5.symmetric_regularization_sequence_local_error_tendsto
+#check EllipticLaw.Section5.markedPlaneGraph_isTree
+#check EllipticLaw.Section5.markedTreeWeight_map_equiv
+#check EllipticLaw.Section5.markedTreeWeightConvergence_finite
+#check EllipticLaw.Section5.markedPlaneGraph_message_eq
+#check EllipticLaw.Section5.markedPlaneWeight_eq_markedTreeWeight
+#check EllipticLaw.Section5.markedPlaneWeight_converges_of_marked_trees
+
+#check EllipticLaw.Section5.markedPlaneMessage_shift_root
+#check EllipticLaw.Section5.profileWordTreeValue_converges
+#check EllipticLaw.Section5.profileWordTreeMessage_circular
+
+#check EllipticLaw.Section5.profileStarWord_expectation_eq_treeMessage
+
+#check EllipticLaw.Section5.profileCStarWord_trace_eq_treeValue
+
+#check EllipticLaw.Section5.profileCStarWord_trace_converges
+
+#check EllipticLaw.Section5.regularizedSquaredModulus_moments_converge
+
+#check EllipticLaw.Section5.fockProfileMatrix_norm_bound
+
+#check EllipticLaw.Section5.symmetric_fixedHeight_log_converges
+
+#check EllipticLaw.Section5.symmetric_fixedHeight_local_limit
+
+#check EllipticLaw.Section5.regularized_cluster_local_bound
+
+#check EllipticLaw.Section5.weak_limit_of_regularized_local_limits
+
+#check EllipticLaw.Section5.symmetric_markedTree_brown_weak_limit
+
+#check EllipticLaw.Section5.profileCStarWord_trace_difference_tendsto
+
+#check EllipticLaw.Section5.symmetric_fixedHeight_log_difference_tendsto
+
+#check EllipticLaw.Section5.symmetric_brown_potential_difference_tendsto
+
+#check EllipticLaw.Section5.asymmetric_pressure_limit_of_mean_brown_limit
+
+#check EllipticLaw.Section5.corollary52_brown_limit
+
+#check EllipticLaw.Section5.corollary52_ESD_inProbability
+
+#check EllipticLaw.Section5.corollary52_ESD_almostSure
+
+#check EllipticLaw.Section5.corollary51_brown_and_pressure
+
+#check EllipticLaw.Section5.corollary51_ESD_inProbability
+
+#check EllipticLaw.Section5.corollary51_ESD_almostSure
+
+#check EllipticLaw.Section5.weightedKernelProfile_average_difference
+#check EllipticLaw.Section5.periodicBandSupport_card_exact
+#check EllipticLaw.Section5.weightedPeriodicBandProfile_entry_cap
+#check EllipticLaw.Section5.weightedPeriodicBandSequence_vanishing
+#check EllipticLaw.Section5.weighted_plane_message_diagonal_error
+#check EllipticLaw.Section5.weighted_tree_coefficients_reduce_to_diagonal
+#check EllipticLaw.Section5.squared_modulus_moment_difference_of_tree_errors
+#check EllipticLaw.Section5.ae_continuous_grid_quadrature
+#check EllipticLaw.Section5.band_oscillation_at_continuity
+#check EllipticLaw.Section5.ae_continuous_band_average_oscillation
+#check EllipticLaw.Section5.weighted_band_tree_power_integral
+#check EllipticLaw.Section5.fixedHeight_log_difference_of_moments
+#check EllipticLaw.Section5.tree_brown_potential_difference_tendsto
+#check EllipticLaw.Section5.zeroHeightDysonPotential_diagonal
+#check EllipticLaw.Section5.diagonal_fockBrown_eq_circular_mixture
+#check EllipticLaw.Section5.circularRadiusLaw_eq_unit_disk_map
+#check EllipticLaw.Section5.envelopeCircularMixture_integral
+#check EllipticLaw.Section5.sampled_circular_mixtures_tendsto
+#check EllipticLaw.Section5.weighted_band_brown_weak_limit
+#check EllipticLaw.Section5.weighted_band_ESD_mean
+#check EllipticLaw.Section5.weighted_band_ESD_inProbability
+#check EllipticLaw.Section5.weighted_band_ESD_almostSure
+
+#check EllipticLaw.Section5.stochastic_tree_root_message
+#check EllipticLaw.Section5.cyclic_connected_labels_distance
+#check EllipticLaw.Section5.weighted_band_graph_tree_power_integral
+#check EllipticLaw.Section5.UniformDarbouxIntegrable
+#check EllipticLaw.Section5.uniformDarbouxIntegrable_iff_ae_continuous
+#check EllipticLaw.Section5.weighted_periodic_band_tree_limit
+#check EllipticLaw.Section5.weighted_periodic_band_brown_limit
+#check EllipticLaw.Section5.weighted_periodic_band_ESD_mean
+#check EllipticLaw.Section5.weighted_periodic_band_ESD_inProbability
+#check EllipticLaw.Section5.weighted_periodic_band_ESD_almostSure
+#check EllipticLaw.Section5.weighted_periodic_band_canonical_ESD
+#check EllipticLaw.Section5.symmetric_tree_brown_limit_unique

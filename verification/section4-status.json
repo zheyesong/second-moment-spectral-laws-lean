@@ -1,0 +1,203 @@
+{
+  "scope": "All numbered Section 4 conclusions and the proofs of Theorem 1.3 and Corollaries 1.4-1.5 given there, in the concrete full-Fock standard circular model.",
+  "status": "complete in the stated concrete circular model; all numbered conclusions and closing applications proved",
+  "full_section_4_proved": true,
+  "section4_modules": 520,
+  "section4_proved_theorems": 2296,
+  "section4_source_lines": 39293,
+  "proved": [
+    {
+      "paper": "Proposition 4.1",
+      "result": "Mean bounded-Lipschitz comparison for arbitrary permutation phases, in probability and almost surely under the power small-ball assumption, against the Brown law of the full profile. Both the ordinary and vanishing-cost rescaled regimes are proved, with arbitrary couplings across dimensions.",
+      "modules": [
+        "FockBrownRandomComparison",
+        "FockBrownRescaledRandomComparison"
+      ],
+      "entry_points": [
+        "fockBrown_mean_zero_comparison",
+        "fockBrown_zero_comparison_inProbability",
+        "fockBrown_ae_zero_comparison",
+        "fockBrown_rescaled_mean_zero_comparison",
+        "fockBrown_rescaled_ae_zero_comparison",
+        "fockBrown_mean_empirical_comparison",
+        "fockBrown_rescaled_ae_empirical_comparison"
+      ]
+    },
+    {
+      "paper": "Corollary 4.2",
+      "result": "Weak ESD convergence in probability or almost surely is equivalent to local planar L1 convergence of the permanent pressure. The limit has that pressure as its logarithmic potential and is identified by the conventional distributional Laplacian. Both rescaling regimes and arbitrary permutation phases are included.",
+      "modules": [
+        "FockBrownRandomPressureCriteria",
+        "FockBrownRescaledPressureCriteria",
+        "FockBrownPressureLimit",
+        "FockBrownIdentifiedRandomLimits"
+      ],
+      "entry_points": [
+        "fockBrown_empirical_inProbability_pressure_criterion",
+        "fockBrown_empirical_almostSure_pressure_criterion",
+        "fockBrown_rescaled_empirical_inProbability_pressure_criterion",
+        "fockBrown_rescaled_empirical_almostSure_pressure_criterion",
+        "fockBrown_empirical_limit_inProbability_identified",
+        "fockBrown_rescaled_empirical_limit_almostSure_identified"
+      ]
+    },
+    {
+      "paper": "Proposition 4.3",
+      "result": "Uniform expected local logarithm/permanent-pressure comparison for the original Dini entry law, and almost-sure local comparison under the power small-ball assumption. The bounded-cost row/column normalization, Dini approximation and concentration inputs are discharged.",
+      "modules": [
+        "Proposition43"
+      ],
+      "entry_points": [
+        "proposition43_expected",
+        "proposition43_almostSure",
+        "proposition43_almostSure_integer_disks"
+      ]
+    },
+    {
+      "paper": "Lemma 4.4",
+      "result": "The actual CFC trace-log is identified with the positive vector Dyson formula and its zero-height limit at every point outside the finite diagonal set. The attained variational formula and full supported Bethe permanent inequality give the two bounds in (4.9), including zero variances and boundary trial masses.",
+      "modules": [
+        "FockDysonPotentialIdentity",
+        "FockBrownPointwisePotential",
+        "ZeroHeightVariationalOptimizer",
+        "SupportedBethePermanent"
+      ],
+      "entry_points": [
+        "fockRegularizedLogPotential_eq_finiteDysonPotential",
+        "fockBrownMeasure_potential_eq_dyson",
+        "fockBrownMeasure_dyson_permanent_bounds",
+        "exists_zeroHeightDyson_variational_optimizer",
+        "supported_bethe_permanent_lower"
+      ]
+    },
+    {
+      "paper": "Corollary 4.5",
+      "result": "Pointwise variance monotonicity, activity-ratio bound and variance-rescaling bound for the actual Brown logarithmic potential away from diagonal centers.",
+      "modules": [
+        "FockBrownPointwisePotential"
+      ],
+      "entry_points": [
+        "fockBrownMeasure_profile_mono",
+        "fockBrownMeasure_activity_bounds",
+        "fockBrownMeasure_rescaling_bounds"
+      ]
+    },
+    {
+      "paper": "Proposition 4.6",
+      "result": "Uniform normalized permanent/Brown-potential comparison over all diagonal fields and shifts whose activities exceed any fixed positive floor, in the paper normalization.",
+      "modules": [
+        "Proposition46Brown"
+      ],
+      "entry_points": [
+        "proposition46_brown_normalized_excess"
+      ]
+    },
+    {
+      "paper": "Lemma 4.7",
+      "result": "The exact finite active-edge entropy estimate (4.26), with the actual activity covariance matrix and both Frobenius error terms, for every finite permutation law.",
+      "modules": [
+        "ActiveEdgeEntropyBound"
+      ],
+      "entry_points": [
+        "permutation_entropy_active_edge_bound"
+      ]
+    },
+    {
+      "paper": "Proposition 4.8",
+      "result": "Uniform local planar L1 permanent/Brown-potential comparison over all diagonal fields, assuming vanishing maximum variance and bounded logarithmic row average.",
+      "modules": [
+        "FockBrownComparisons"
+      ],
+      "entry_points": [
+        "uniform_permanentPressure_fockBrown_small",
+        "permanentPressure_fockBrown_tendsto"
+      ]
+    },
+    {
+      "paper": "Theorem 1.3, proved in Section 4.5",
+      "result": "Under bounded average total variance and bounded diagonal mean squares, every bounded continuous real test has mean absolute comparison tending to zero and hence comparison in probability. Under the power small-ball assumption one full-measure event gives convergence for all bounded continuous tests simultaneously.",
+      "modules": [
+        "MainBrownComparisonTests"
+      ],
+      "entry_points": [
+        "theorem13_bounded_test_mean",
+        "theorem13_bounded_test_inProbability",
+        "theorem13_bounded_test_almostSure"
+      ]
+    },
+    {
+      "paper": "Corollary 1.4 and (4.4), proved in Section 4.5",
+      "result": "The zero-field ESD converges iff the scalar permanent pressures converge pointwise. The limiting law is rotation invariant; right derivatives recover closed squared-radius disk masses and their limit recovers the atom at zero. The uniform unit disk has the explicit pressure exp(t)-1 for t<=0 and t for t>0; convergence to the circular law is equivalent to convergence to this explicit pressure. Ordinary and rescaled regimes, in probability and almost surely, are included.",
+      "modules": [
+        "FockBrownRadial",
+        "FockBrownRescaledRadial",
+        "CircularPressureTarget",
+        "ScalarESDPressureCriteria"
+      ],
+      "entry_points": [
+        "fockBrown_empirical_scalar_inProbability_criterion",
+        "fockBrown_empirical_scalar_almostSure_criterion",
+        "fockBrown_scalar_limit_identifies_radial_law",
+        "fockBrown_rescaled_scalar_limit_identifies_radial_law",
+        "circularProbabilityMeasure_radial_pressure",
+        "fockBrown_empirical_circular_inProbability_criterion",
+        "fockBrown_rescaled_empirical_circular_almostSure_criterion"
+      ]
+    },
+    {
+      "paper": "Corollary 1.5, proved in Section 4.5",
+      "result": "Explicit exceptional-row reductions use a positive scale sqrt(normalized exceptional log cost)+1/(n+1). Their average logarithmic cost tends to zero, their maximum variance vanishes, and their row tails inherit the background hypothesis. This proves all comparisons against the full-profile Brown law, the pressure criteria, the scalar criterion and the circular-law target criterion under the exact finite exceptional-edge log-cost assumption.",
+      "modules": [
+        "ExceptionalVarianceSequence",
+        "ExceptionalVarianceConsequences",
+        "ExceptionalScalarESDCriteria",
+        "MainBrownComparisonTests"
+      ],
+      "entry_points": [
+        "exceptionalLogCost_eq_sum_edges",
+        "exists_exceptional_vanishing_cost_rescaling",
+        "corollary15_bounded_test_inProbability",
+        "corollary15_bounded_test_almostSure",
+        "exceptional_variance_empirical_scalar_inProbability_criterion",
+        "exceptional_variance_empirical_circular_almostSure_criterion"
+      ]
+    },
+    {
+      "paper": "Concrete circular von Neumann model and Brown-measure definition",
+      "result": "Actual Hilbert-space circular operators satisfy every joint star moment of the independent circular Wick recursion. A containing concrete von Neumann algebra has a faithful normalized tracial WOT-continuous state. Finite matrices are represented as a literal Mathlib VonNeumannAlgebra on a finite Hilbert direct sum, with faithful normalized normal trace and preserved CFC. A compact Brown probability law exists uniquely for the literal spatial trace-log and has the asserted pointwise off-center potential and distributional Laplacian.",
+      "modules": [
+        "ConcreteCircularJointLaw",
+        "VonNeumannFiniteAmplification",
+        "FockSpatialVonNeumannTrace",
+        "FockSpatialBrownMeasure",
+        "FockSpatialMatrixEntries",
+        "FockSpatialPositiveTrace"
+      ],
+      "entry_points": [
+        "fockVonNeumannCircular_standard_joint_law",
+        "vonNeumannAmplificationMatrixMap_bijective",
+        "fockSpatialMatrixTrace_tracial",
+        "fockSpatialMatrixTrace_faithful",
+        "fockSpatialAmbientTrace_wot_continuous",
+        "fockSpatialRegularizedLogPotential_eq",
+        "fockSpatialDeformedMatrix_entry",
+        "existsUnique_spatialBrownMeasure",
+        "fockBrownMeasure_spatial_cfc_limit_off_centers",
+        "fockSpatialBrownMeasure_distributional_laplacian",
+        "fockBrownMeasure_compact_support",
+        "fockSpatialMatrixTrace_star_mul_nonneg_complex"
+      ]
+    }
+  ],
+  "remaining": [],
+  "model_and_statement_conventions": [
+    "The concrete standard circular family satisfies its complete joint Wick recursion. The Abstract extension proves equivalence with ordinary centered-subalgebra freeness and standard single-generator circular star laws, and representation-independent CFC trace-log and Brown-law transfer. See abstract-bridge-status.json. The concrete bounded operators, containing von Neumann algebra and trace are constructed.",
+    "The Brown law is the unique compact probability law with the literal concrete spatial CFC trace-log potential almost everywhere. Its existence, compact support, pointwise off-center identification and classical distributional Laplacian are proved. The real-valued representative is zero on the finite diagonal set only as an almost-everywhere convention; no finite value is claimed for the extended logarithm at an atom.",
+    "Planar local L1 is expressed on closed disks and uniform convergence by the equivalent positive-epsilon/eventually/for-all-diagonal-fields formulation. Profiles have size n+1, covering every positive finite dimension. No profile symmetry, irreducibility, stochasticity, fourth moment of the original entries or independence across dimensions is added.",
+    "The main conclusions use alternative intermediate proofs: compact finite variational optimization replaces irreducible-block zero-height Green limits, and a qualitative cycle estimate replaces an unnecessary sharper explicit logarithmic rate. This is a formalization of the conclusions and needed dependencies, not a transcription of every displayed intermediate bound."
+  ],
+  "every_displayed_intermediate_bound_formalized": false,
+  "proof_count_is_not_a_coverage_percentage": true,
+  "local_only": true,
+  "github_used": false
+}

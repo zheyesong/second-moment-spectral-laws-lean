@@ -1,0 +1,10 @@
+.lake/
+*.olean
+*.ilean
+.DS_Store
+__pycache__/
+
+# Local output from scripts/check.py
+/verification/*.log
+/verification/source-sha256.json
+/verification/summary.json

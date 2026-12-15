@@ -1,0 +1,29 @@
+module
+
+import EllipticLaw
+
+#check EllipticLaw.Arxiv261125547.theorem11_inProbability
+#check EllipticLaw.Arxiv261125547.theorem11_almostSure
+#check EllipticLaw.Arxiv261125547.theorem11_mean_boundedLipschitz
+#check EllipticLaw.Arxiv261125547.theorem11_bounded_test_inProbability
+#check EllipticLaw.Arxiv261125547.theorem11_bounded_test_almostSure
+
+#print axioms EllipticLaw.Arxiv261125547.theorem11_inProbability
+#print axioms EllipticLaw.Arxiv261125547.theorem11_almostSure
+#print axioms EllipticLaw.Arxiv261125547.theorem11_mean_boundedLipschitz
+#print axioms EllipticLaw.Arxiv261125547.theorem11_bounded_test_inProbability
+#print axioms EllipticLaw.Arxiv261125547.theorem11_bounded_test_almostSure
+
+#check EllipticLaw.almostSureEllipticLaw_realSubspaces
+#check EllipticLaw.Section4.theorem13_bounded_test_mean
+#check EllipticLaw.Section4.theorem13_bounded_test_inProbability
+#check EllipticLaw.Section4.theorem13_bounded_test_almostSure
+#check EllipticLaw.Abstract.abstract_theorem13_bounded_test_mean
+#check EllipticLaw.Abstract.abstract_theorem13_bounded_test_inProbability
+#check EllipticLaw.Abstract.abstract_theorem13_bounded_test_almostSure
+#check EllipticLaw.Section4.fockBrown_empirical_scalar_inProbability_criterion
+#check EllipticLaw.Section4.fockBrown_empirical_scalar_almostSure_criterion
+#check EllipticLaw.Section4.fockBrown_empirical_circular_inProbability_criterion
+#check EllipticLaw.Section4.fockBrown_empirical_circular_almostSure_criterion
+#check EllipticLaw.Section5.theorem16_inProbability
+#check EllipticLaw.Section5.theorem16_almostSure

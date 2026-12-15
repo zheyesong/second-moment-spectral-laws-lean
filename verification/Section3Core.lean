@@ -1,0 +1,22 @@
+module
+
+import EllipticLaw.Section3Theorem
+import EllipticLaw.Section3MeanWeakLaw
+import EllipticLaw.Appendix.HeterogeneousStarSmallBall
+import EllipticLaw.Appendix.HeterogeneousStarSecondMoment
+
+/-! A smaller verification entry point for the main Section 3 conclusions and
+named heterogeneous Appendix A.2 estimates. Stronger optional intermediate
+projection statements remain available from the full project root. -/
+
+#check EllipticLaw.almostSureEllipticLaw_proved
+#check EllipticLaw.almostSure_boundedLipschitz_ellipticLaw_proved
+#check EllipticLaw.mean_boundedLipschitz_ellipticLaw_proved
+#check EllipticLaw.heterogeneous_star_shift_smallBall_uniform
+#check EllipticLaw.heterogeneous_star_full_smallBall_uniform
+#check EllipticLaw.heterogeneous_star_secondMoment_twoSided_uniform
+
+#print axioms EllipticLaw.almostSureEllipticLaw_proved
+#print axioms EllipticLaw.mean_boundedLipschitz_ellipticLaw_proved
+#print axioms EllipticLaw.heterogeneous_star_full_smallBall_uniform
+#print axioms EllipticLaw.heterogeneous_star_secondMoment_twoSided_uniform

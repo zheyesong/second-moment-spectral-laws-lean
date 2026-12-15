@@ -1,0 +1,87 @@
+module
+
+import EllipticLaw
+
+/-! Main Section 4 conclusions and the literal concrete Brown model. -/
+
+-- Proposition 4.1
+#check EllipticLaw.Section4.fockBrown_mean_zero_comparison
+#check EllipticLaw.Section4.fockBrown_zero_comparison_inProbability
+#check EllipticLaw.Section4.fockBrown_ae_zero_comparison
+#check EllipticLaw.Section4.fockBrown_rescaled_mean_zero_comparison
+#check EllipticLaw.Section4.fockBrown_rescaled_ae_zero_comparison
+#check EllipticLaw.Section4.fockBrown_mean_empirical_comparison
+#check EllipticLaw.Section4.fockBrown_rescaled_ae_empirical_comparison
+
+-- Corollary 4.2
+#check EllipticLaw.Section4.fockBrown_empirical_inProbability_pressure_criterion
+#check EllipticLaw.Section4.fockBrown_empirical_almostSure_pressure_criterion
+#check EllipticLaw.Section4.fockBrown_rescaled_empirical_inProbability_pressure_criterion
+#check EllipticLaw.Section4.fockBrown_rescaled_empirical_almostSure_pressure_criterion
+#check EllipticLaw.Section4.fockBrown_empirical_limit_inProbability_identified
+#check EllipticLaw.Section4.fockBrown_rescaled_empirical_limit_almostSure_identified
+
+-- Proposition 4.3
+#check EllipticLaw.Section4.proposition43_expected
+#check EllipticLaw.Section4.proposition43_almostSure
+#check EllipticLaw.Section4.proposition43_almostSure_integer_disks
+
+-- Lemma 4.4
+#check EllipticLaw.Section4.fockRegularizedLogPotential_eq_finiteDysonPotential
+#check EllipticLaw.Section4.fockBrownMeasure_potential_eq_dyson
+#check EllipticLaw.Section4.fockBrownMeasure_dyson_permanent_bounds
+#check EllipticLaw.Section4.exists_zeroHeightDyson_variational_optimizer
+#check EllipticLaw.Section4.supported_bethe_permanent_lower
+
+-- Corollary 4.5
+#check EllipticLaw.Section4.fockBrownMeasure_profile_mono
+#check EllipticLaw.Section4.fockBrownMeasure_activity_bounds
+#check EllipticLaw.Section4.fockBrownMeasure_rescaling_bounds
+
+-- Proposition 4.6
+#check EllipticLaw.Section4.proposition46_brown_normalized_excess
+
+-- Lemma 4.7
+#check EllipticLaw.Section4.permutation_entropy_active_edge_bound
+
+-- Proposition 4.8
+#check EllipticLaw.Section4.uniform_permanentPressure_fockBrown_small
+#check EllipticLaw.Section4.permanentPressure_fockBrown_tendsto
+
+-- Theorem 1.3, proved in Section 4.5
+#check EllipticLaw.Section4.theorem13_bounded_test_mean
+#check EllipticLaw.Section4.theorem13_bounded_test_inProbability
+#check EllipticLaw.Section4.theorem13_bounded_test_almostSure
+
+-- Corollary 1.4 and (4.4), proved in Section 4.5
+#check EllipticLaw.Section4.fockBrown_empirical_scalar_inProbability_criterion
+#check EllipticLaw.Section4.fockBrown_empirical_scalar_almostSure_criterion
+#check EllipticLaw.Section4.fockBrown_scalar_limit_identifies_radial_law
+#check EllipticLaw.Section4.fockBrown_rescaled_scalar_limit_identifies_radial_law
+#check EllipticLaw.Section4.circularProbabilityMeasure_radial_pressure
+#check EllipticLaw.Section4.fockBrown_empirical_circular_inProbability_criterion
+#check EllipticLaw.Section4.fockBrown_rescaled_empirical_circular_almostSure_criterion
+
+-- Corollary 1.5, proved in Section 4.5
+#check EllipticLaw.Section4.exceptionalLogCost_eq_sum_edges
+#check EllipticLaw.Section4.exists_exceptional_vanishing_cost_rescaling
+#check EllipticLaw.Section4.corollary15_bounded_test_inProbability
+#check EllipticLaw.Section4.corollary15_bounded_test_almostSure
+#check EllipticLaw.Section4.exceptional_variance_empirical_scalar_inProbability_criterion
+#check EllipticLaw.Section4.exceptional_variance_empirical_circular_almostSure_criterion
+
+-- Concrete circular von Neumann model and Brown-measure definition
+#check EllipticLaw.Section4.fockVonNeumannCircular_standard_joint_law
+#check EllipticLaw.Section4.vonNeumannAmplificationMatrixMap_bijective
+#check EllipticLaw.Section4.fockSpatialMatrixTrace_tracial
+#check EllipticLaw.Section4.fockSpatialMatrixTrace_faithful
+#check EllipticLaw.Section4.fockSpatialAmbientTrace_wot_continuous
+#check EllipticLaw.Section4.fockSpatialRegularizedLogPotential_eq
+#check EllipticLaw.Section4.fockSpatialDeformedMatrix_entry
+#check EllipticLaw.Section4.existsUnique_spatialBrownMeasure
+#check EllipticLaw.Section4.fockBrownMeasure_spatial_cfc_limit_off_centers
+#check EllipticLaw.Section4.fockSpatialBrownMeasure_distributional_laplacian
+#check EllipticLaw.Section4.fockBrownMeasure_compact_support
+
+
+#check EllipticLaw.Section4.fockSpatialMatrixTrace_star_mul_nonneg_complex

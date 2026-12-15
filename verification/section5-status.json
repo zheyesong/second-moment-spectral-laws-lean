@@ -1,0 +1,176 @@
+{
+  "scope": "Section 5 named results and requested examples, in the concrete full-Fock/Wick model; local-only",
+  "status": "proved in the concrete full-Fock/Wick model",
+  "full_section_5_proved": true,
+  "section5_modules": 193,
+  "section5_proved_theorems": 664,
+  "section5_source_lines": 13471,
+  "proved": [
+    {
+      "paper": "Proposition 5.5",
+      "status": "proved",
+      "result": "The actual permanent polynomial is identified. Mean, in-probability and almost-sure common limits and mean/almost-sure Brown-plus-ESD comparisons are proved, including all prescribed permutation phases, both ordinary and vanishing-cost rescaled regimes, and arbitrary couplings across dimensions.",
+      "entry_points": [
+        "proposition55_mean_comparison",
+        "proposition55_almostSure_comparison",
+        "proposition55_common_limit_inProbability",
+        "proposition55_common_limit_almostSure",
+        "rescaled_proposition55_mean_comparison",
+        "rescaled_proposition55_common_limit_almostSure"
+      ]
+    },
+    {
+      "paper": "Theorem 1.6 (proof in Section 5.3)",
+      "status": "proved",
+      "result": "Mean bounded-Lipschitz and in-probability circular universality for permanental zeros of diffuse doubly stochastic profiles; almost-sure weak convergence under the power small-ball condition, under arbitrary dimension couplings. The proof uses the exact circular Brown law of every finite doubly stochastic profile.",
+      "entry_points": [
+        "theorem16_mean_boundedLipschitz",
+        "theorem16_inProbability",
+        "theorem16_almostSure",
+        "stochastic_fockBrownMeasure_eq_circular"
+      ]
+    },
+    {
+      "paper": "Lemma 5.4",
+      "status": "proved in the actual concrete Brown model",
+      "result": "The scalar G, convexity of its logarithmic-activity composition, the full finite variational identity, attainment at log v, exact directional derivative cancellation, and the literal regularized Fock trace-log formula.",
+      "entry_points": [
+        "lemma54_finite_dyson_variational_formula",
+        "lemma54_infimum_attained",
+        "lemma54_regularized_brown_variational_formula",
+        "radialVariationalActivity_expanded"
+      ]
+    },
+    {
+      "paper": "Theorem 5.3 (complete characterization)",
+      "status": "proved in the actual concrete model",
+      "result": "The full if-and-only-if characterization for every M>0 is proved. Necessity includes every in-probability ESD subsequential limit. Sufficiency constructs profiles in every positive dimension, proves their row/column caps, diffuse entries and pressure limit, constructs a literal countable-product random-matrix process, and proves weak ESD convergence in probability. Under the paper power-small-ball assumption, almost-sure convergence holds under arbitrary couplings across dimensions. The normalized target, variance scaling and dimension padding are proved; no pressure convergence or tree moment limit is assumed.",
+      "entry_points": [
+        "theorem53_realizable_iff",
+        "theorem53_ESD_subsequential_necessity",
+        "theorem53_profile_realization",
+        "theorem53_canonical_ESD_realization",
+        "theorem53_ESD_realization",
+        "theorem53_ESD_realization_almostSure",
+        "theorem53_brown_realization"
+      ]
+    },
+    {
+      "paper": "Disk separated from an annulus",
+      "status": "proved, including spectral convergence",
+      "result": "An actual probability law with the exact displayed area density in radius parameters, rotation invariance, CDF, quantile, empty gap, no atom at zero and radial admissibility. The explicit two-weight cycle is identified with the general construction. Profiles in every positive dimension, their padding and variance bounds, pressure convergence, ESD convergence in probability, and almost-sure convergence under the paper small-ball condition are proved. A literal countable-product matrix process is provided.",
+      "entry_points": [
+        "diskAnnulus_area_density",
+        "diskAnnulus_radial_distribution_gap",
+        "diskAnnulus_no_atom_zero",
+        "diskAnnulus_radial_admissibility",
+        "diskAnnulus_padded_profile_eq",
+        "diskAnnulus_ESD_convergence",
+        "diskAnnulus_ESD_almostSure",
+        "diskAnnulus_canonical_ESD_convergence"
+      ]
+    },
+    {
+      "paper": "Corollaries 5.1 and 5.2",
+      "status": "proved in the actual concrete model",
+      "result": "The full marked-tree and unmarked-tree convergence criteria are proved with the paper profile, diagonal and entry-law hypotheses. The actual Brown laws converge weakly; ESDs converge weakly in probability, and almost surely under power small-ball with arbitrary dimension couplings. In zero diagonal field the limit is rotation invariant, the scalar permanent pressure converges and its right derivative identifies the squared-radius distribution. Literal Fock word/C-star trace tree expansions, uniform 2 sqrt M operator norm, all squared-modulus moments, fixed-height logarithm and local L1 convergence are proved. Uniform symmetric regularization removal and weak-cluster uniqueness avoid constructing a limit operator. Actual symmetric averaged perturbation stability and the lower/upper permanent sandwich discharge general asymptotic symmetry. No pressure, moment, logarithm, Brown-limit or tree-perturbation convergence beyond the stated marked-tree hypothesis is assumed.",
+      "entry_points": [
+        "treeWeight",
+        "markedTreeWeight",
+        "unmarked_limits_give_zeroField_marked_limits",
+        "symmetric_regularization_closedDisk_error",
+        "symmetric_regularization_sequence_local_error_tendsto",
+        "markedPlaneWeight_stability",
+        "markedPlaneWeight_symmetric_sandwich_error",
+        "markedPlaneGraph_isTree",
+        "markedPlaneWeight_eq_markedTreeWeight",
+        "markedPlaneWeight_converges_of_marked_trees",
+        "markedPlaneWeight_limit_transfer",
+        "profileWordTreeValue_converges",
+        "profileWordTreeMessage_circular",
+        "profileStarWord_expectation_eq_treeMessage",
+        "profileCStarWord_trace_eq_treeValue",
+        "profileCStarWord_trace_converges",
+        "regularizedSquaredModulus_moments_converge",
+        "fockProfileMatrix_norm_bound",
+        "symmetric_fixedHeight_log_converges",
+        "symmetric_fixedHeight_local_limit",
+        "symmetric_markedTree_brown_weak_limit",
+        "symmetric_brown_potential_difference_tendsto",
+        "asymmetric_pressure_limit_of_mean_brown_limit",
+        "corollary52_brown_limit",
+        "corollary52_ESD_inProbability",
+        "corollary52_ESD_almostSure",
+        "corollary51_brown_and_pressure",
+        "corollary51_ESD_inProbability",
+        "corollary51_ESD_almostSure"
+      ]
+    },
+    {
+      "paper": "Theorem 5.3 constructive quantile inputs",
+      "status": "proved and assembled into the complete realization theorem",
+      "result": "Actual target squared-radius CDF continuity, a compact-set quantile, Q(p)\u2264p, the exact CDF/quantile relation including the atom at zero, saturation when Q(p)>0, and monotonicity of Q(p)/p. The continuity hypotheses in the scalar lemmas are discharged for the actual admissible target laws. The uniform quantile is proved to reproduce the actual squared-radius law and radial pressure. Actual midpoint cycle profiles satisfy the variance bounds; the example weights agree with the general quantile construction. The uniform L/(L+1) clipping error is proved.",
+      "entry_points": [
+        "radialQuantile_le_iff",
+        "radialQuantile_cdf_eq_parameter_of_positive",
+        "admissible_radial_quantile_properties",
+        "quantileRadiusLaw_eq_squaredRadiusLaw",
+        "uniform_quantile_radial_pressure",
+        "realizingCycleProfile_bounds",
+        "annularGap_general_quantile_eq",
+        "annularGap_general_cycle_weights_eq",
+        "cycle_pressure_average_clipping_error"
+      ]
+    },
+    {
+      "paper": "Theorem 5.3 cycle permanent and pressure asymptotics",
+      "status": "proved and assembled, including arbitrary-dimension padding",
+      "result": "Exact equation (5.6), with all layer-subset and permutation enumeration discharged. Decreasing nonnegative elementary-symmetric bounds, zero-product cases, uniform auxiliary factorial and midpoint corrections, and a separable-product comparison give an explicit pressure error. Actual target quantile midpoint quadrature identifies the limit as the target radial pressure. Convergence holds whenever both layer length and width tend to infinity, at arbitrary relative rates; no pressure convergence is assumed.",
+      "entry_points": [
+        "weighted_cycle_permanent_expansion",
+        "elementarySubsetSum_bounds",
+        "normalized_factorial_log_bounds",
+        "midpoint_cycle_permanent_pressure_error",
+        "quantile_midpoint_integral_error",
+        "realizing_cycle_pressure_error",
+        "realizing_cycle_pressure_tendsto"
+      ]
+    },
+    {
+      "paper": "Weighted periodic-band example",
+      "status": "proved, including the Riemann-integrable envelope hypothesis and spectral convergence",
+      "result": "The literal cyclic-distance profile b(i/N)b(j/N)/(2W+1) is implemented in every positive dimension. Exact support counts, row/column caps and diffuse entries are proved. Riemann integrability is expressed as the vanishing upper-minus-lower Darboux sums on closed uniform grid cells. The bounded-envelope Lebesgue criterion is proved in both directions; no continuity or measurability is added to the final input. Uniform vertex marginals in stochastic finite-tree label sums and graph-path locality give the exact power-integral limit for every finite graph tree, including repeated labels. Actual Fock word moments transfer to fixed-height logarithms and zero-height Brown potentials. Diagonal Brown measures equal finite mixtures of circular laws. The limit is the actual pushforward law of b(X)Z for independent uniform X and unit-disk Z, using a point mass when the radius is zero. Brown weak convergence, mean/in-probability ESD convergence and almost-sure convergence under the paper power-small-ball hypothesis hold under arbitrary dimension couplings. A literal countable-product realization is supplied. Global continuity, pressure/moment/Brown limits and tree perturbation limits are all proved rather than assumed.",
+      "entry_points": [
+        "weightedPeriodicBandProfile_formula",
+        "periodicBandSupport_card_exact",
+        "ae_continuous_band_average_oscillation",
+        "weighted_band_tree_power_integral",
+        "fixedHeight_log_difference_of_moments",
+        "tree_brown_potential_difference_tendsto",
+        "zeroHeightDysonPotential_diagonal",
+        "diagonal_fockBrown_eq_circular_mixture",
+        "envelopeCircularMixture_integral",
+        "sampled_circular_mixtures_tendsto",
+        "weighted_band_brown_weak_limit",
+        "weighted_band_ESD_mean",
+        "weighted_band_ESD_inProbability",
+        "weighted_band_ESD_almostSure",
+        "UniformDarbouxIntegrable",
+        "uniformDarbouxIntegrable_iff_ae_continuous",
+        "stochastic_tree_root_message",
+        "weighted_band_graph_tree_power_integral",
+        "weighted_periodic_band_tree_limit",
+        "weighted_periodic_band_brown_limit",
+        "weighted_periodic_band_ESD_inProbability",
+        "weighted_periodic_band_ESD_mean",
+        "weighted_periodic_band_ESD_almostSure",
+        "weighted_periodic_band_canonical_ESD"
+      ]
+    }
+  ],
+  "remaining": [],
+  "model_scope": "Actual full-Fock/Wick realization from verified Section 4. The Abstract extension proves the ordinary-freeness equivalence and exact representation-independent trace-log and Brown-law transfer; see abstract-bridge-status.json.",
+  "local_only": true,
+  "riemann_input_representation": "UniformDarbouxIntegrable: upper minus lower Darboux sums on the closed cells of uniform partitions tend to zero. For bounded nonnegative envelopes, equivalence with almost-everywhere continuity is proved in Lean. Interoperability with mathlib BoxIntegral is not asserted.",
+  "user_scope": "All requested Section 5 conclusions and examples; ancillary profile comparisons excluded at the user request."
+}
